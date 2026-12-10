@@ -5,14 +5,16 @@
     about: "01_about",
     projects: "02_projects",
     skills: "03_skills",
-    education: "04_education",
-    contact: "05_contact",
+    education: "04_experience",
+    cv: "05_cv",
+    contact: "06_contact",
   };
   const PANEL_TITLES = {
     about: "About",
     projects: "Projects",
     skills: "Skills",
-    education: "Education",
+    education: "Experience & Education",
+    cv: "CV",
     contact: "Contact",
   };
   const VALID_PANELS = Object.keys(PANEL_COORDS);

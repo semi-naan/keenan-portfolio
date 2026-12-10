@@ -825,44 +825,6 @@ html.js-ready .stage-panel.is-active {
   background: var(--accent-soft);
 }
 
-.soft-skills {
-  background: var(--surface-solid);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  padding: 18px 20px;
-}
-
-.soft-title {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--accent);
-  text-transform: uppercase;
-  margin-bottom: 12px;
-}
-
-.soft-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-  gap: 8px 18px;
-}
-
-.soft-list li {
-  position: relative;
-  padding-left: 18px;
-  font-size: 0.88rem;
-  color: var(--muted);
-}
-
-.soft-list li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  color: var(--accent);
-  font-weight: 700;
-}
-
 /* ---------- 04 // Education ---------- */
 .edu-list {
   display: flex;
@@ -909,7 +871,31 @@ html.js-ready .stage-panel.is-active {
   color: var(--muted);
 }
 
-/* ---------- 05 // Contact ---------- */
+/* ---------- Panel Subheads ---------- */
+.subhead {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 26px 0 12px;
+}
+
+/* ---------- 05 // CV ---------- */
+.cv-cta-row {
+  margin-bottom: 22px;
+}
+
+.cv-pdf {
+  display: block;
+  width: 100%;
+  height: min(85dvh, 900px);
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+}
+
+/* ---------- 06 // Contact ---------- */
 .contact-lead {
   color: var(--muted);
   font-size: 0.96rem;

@@ -1,6 +1,6 @@
 # Portfolio
 
-A personal portfolio website showcasing my projects, skills, and education as a front-end developer.
+A personal portfolio website showcasing my projects, experience, skills, and education as a full-stack developer (mobile & web).
 
 ## About
 
@@ -16,8 +16,9 @@ This portfolio is still a work in progress. I have more projects that will be ad
 
 - **About** — A quick introduction about me
 - **Projects** — Things I have built and contributed to
-- **Skills** — The languages, tools, and soft skills I work with
-- **Education** — My academic background
+- **Skills** — The languages, frameworks, databases, and tools I work with
+- **Experience** — Internship experience and my academic background
+- **CV** — My curriculum vitae shown directly via an embedded PDF (`Semine_CV.pdf`), with download/open actions
 - **Contact** — How to get in touch
 
 ## Contact

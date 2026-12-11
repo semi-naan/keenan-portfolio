@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f8f7fd" id="themeColorMeta" />
   <meta name="description" content="Portfolio of Keenan Maze Eubank Semine" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Keenan Maze Eubank Semine" />
   <meta property="og:description" content="Full-Stack Developer (Mobile & Web) crafting clean, user-friendly products across React Native, Laravel, Kotlin/Android, and desktop utilities." />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Keenan Maze Eubank Semine" />
-  <meta name="twitter:description" content="Full-Stack Developer based in Cebu City, Philippines, and CertiCode intern. Explore projects, experience, skills, and CV." />
+  <meta name="twitter:description" content="Full-Stack Developer based in Cebu City, Philippines. Explore projects, experience, skills, and CV." />
   <title>Keenan Maze Eubank Semine</title>
   <script>
     document.documentElement.classList.add("js-ready");
@@ -20,13 +21,16 @@
       saved = null;
     }
     const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-    document.documentElement.dataset.theme = saved === "dark" || (!saved && prefersDark) ? "dark" : "";
+    const isDark = saved === "dark" || (!saved && prefersDark);
+    document.documentElement.dataset.theme = isDark ? "dark" : "";
+    const themeColorMeta = document.getElementById("themeColorMeta");
+    if (themeColorMeta) themeColorMeta.setAttribute("content", isDark ? "#191724" : "#f8f7fd");
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%236f5cc9'/><text x='50' y='72' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='64' fill='white'>K</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23634fc0'/><text x='50' y='72' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='64' fill='white'>K</text></svg>" />
 </head>
 <body>
   <a class="skip-link" href="#stage">Skip to content</a>
@@ -135,14 +139,13 @@
           <div class="about-copy">
             <p>
               I'm Keenan Maze Eubank Semine, a Bachelor of Science in Computer Science student at the
-              University of Cebu — Main Campus and a Full-Stack Developer Intern (Mobile &amp; Web) at
-              CertiCode, where I served as the solo mobile developer for the AVAA hiring platform.
+              University of Cebu — Main Campus. I enjoy taking complex problems and turning them into
+              simple, intuitive, and beautiful user experiences.
             </p>
             <p>
               I build across React Native, Expo, and TypeScript on mobile and Laravel on the web, with
-              projects spanning Kotlin/Jetpack Compose Android apps and a JavaFX desktop utility. I
-              enjoy taking complex problems and turning them into simple, intuitive, and beautiful
-              user experiences, and I'm a fast learner who adapts quickly to new frameworks and workflows.
+              projects spanning Kotlin/Jetpack Compose Android apps and a JavaFX desktop utility. I'm
+              a fast learner who adapts quickly to new frameworks and workflows.
             </p>
           </div>
 
@@ -154,10 +157,6 @@
             <div class="fact-box">
               <span class="fact-label">PRIMARY FOCUS</span>
               <strong class="fact-value">Mobile &amp; Web Development</strong>
-            </div>
-            <div class="fact-box">
-              <span class="fact-label">CURRENT ROLE</span>
-              <strong class="fact-value">Full-Stack Intern, CertiCode</strong>
             </div>
             <div class="fact-box">
               <span class="fact-label">EDUCATION</span>
@@ -347,10 +346,10 @@
             <article class="edu-item">
               <div class="edu-year">Sep – Oct 2026</div>
               <div class="edu-body">
-                <h3>Full Stack Developer Intern (Mobile &amp; Web) — CertiCode</h3>
+                <h4>Full Stack Developer Intern (Web) · QA Tester (Mobile) — CertiCode</h4>
                 <p>IT Department · AVAA (Autopilot Virtual Assistant Agency) hiring platform revamp</p>
                 <ul class="project-points">
-                  <li>Solo mobile developer for the AVAA app in React Native, Expo, and TypeScript — job marketplace, application, interview, messaging, and notification flows; integrated the Laravel REST API with authentication and Google sign-in.</li>
+                  <li>Served as QA tester for the AVAA mobile app (React Native, Expo, and TypeScript), testing the job marketplace, application, interview, messaging, and notification flows and validating authentication, Google sign-in, and Laravel REST API integration.</li>
                   <li>Developed web application features, form validations, and employer and administrative controls.</li>
                   <li>Audited the codebase for security and authorization issues — OTP brute-force protection, file-upload restrictions, and access controls; set up GitHub Actions CI/CD and Android APK builds.</li>
                 </ul>
@@ -363,28 +362,28 @@
             <article class="edu-item">
               <div class="edu-year">2023 – Present</div>
               <div class="edu-body">
-                <h3>Bachelor of Science in Computer Science</h3>
+                <h4>Bachelor of Science in Computer Science</h4>
                 <p>University of Cebu — Main Campus · Sanciangko St., Cebu City</p>
               </div>
             </article>
             <article class="edu-item">
               <div class="edu-year">2021 – 2023</div>
               <div class="edu-body">
-                <h3>STEM Track — Senior High School</h3>
+                <h4>STEM Track — Senior High School</h4>
                 <p>University of Cebu — Main Campus, SHS Department · J. Alcantara St., Cebu City</p>
               </div>
             </article>
             <article class="edu-item">
               <div class="edu-year">2017 – 2021</div>
               <div class="edu-body">
-                <h3>Junior High School</h3>
+                <h4>Junior High School</h4>
                 <p>Abellana National School · Osmeña Blvd., Sambag II, Cebu City</p>
               </div>
             </article>
             <article class="edu-item">
               <div class="edu-year">2011 – 2017</div>
               <div class="edu-body">
-                <h3>Primary School</h3>
+                <h4>Primary School</h4>
                 <p>City Central Elementary School · P. Del Rosario St., Sambag I, Cebu City</p>
               </div>
             </article>

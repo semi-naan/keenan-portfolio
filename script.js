@@ -27,6 +27,7 @@
   const sidebarBackdrop = document.getElementById("sidebarBackdrop");
   const activeCoords = Array.from(document.querySelectorAll("[data-active-coord]"));
   const themeToggle = document.getElementById("themeToggle");
+  const themeColorMeta = document.getElementById("themeColorMeta");
   const cmdTrigger = document.getElementById("cmdTrigger");
   const cmdShortcutHint = document.getElementById("cmdShortcutHint");
   const cmdPalette = document.getElementById("cmdPalette");
@@ -98,8 +99,11 @@
 
   /* ---------- Theme Toggle ---------- */
   const syncThemeButton = () => {
-    if (!themeToggle) return;
     const isDark = root.dataset.theme === "dark";
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute("content", isDark ? "#191724" : "#f8f7fd");
+    }
+    if (!themeToggle) return;
     themeToggle.setAttribute("aria-pressed", String(isDark));
     themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
   };
